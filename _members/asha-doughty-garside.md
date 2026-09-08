@@ -1,7 +1,7 @@
 ---
 name: Asha Doughty-Garside
 image: images/members/asha.jpeg
-role: intern
+role: research_intern_alum
 aliases:
   - Asha Doughty-Garside
 links:

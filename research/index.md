@@ -2,7 +2,7 @@
 title: Publications
 nav:
   order: 2
-  tooltip: Publications
+  tooltip: Our research papers
 ---
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research

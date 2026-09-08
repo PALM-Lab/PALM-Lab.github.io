@@ -30,6 +30,10 @@ intern:
   icon: fa-solid fa-book-bookmark
   description: Research Intern
 
+research_intern_alum:
+    icon: fa-solid fa-book-bookmark
+    description: Research Intern
+
 programmer:
   icon: fa-solid fa-code
   description: Programmer
@@ -38,9 +42,9 @@ mascot:
   icon: fa-solid fa-dog
   description: Mascot
 
-honours_graduate_25:
+honours_graduate:
   icon: fa-solid fa-user-graduate
-  description: Honours Graduate (2025)
+  description: Honours Graduate
 
 graduated:
   icon: fa-solid fa-user-graduate

@@ -15,10 +15,14 @@ nav:
 
 {% include section.html %}
 
+# {% include icon.html icon="fa-solid fa-users" %}Alumni
+
+{% include list.html data="members" component="portrait" filters="role: ^(honours_graduate.*)" %}
+
+{% include list.html data="members" component="portrait" filters="role: ^(intern.*)" %}
+
 # {% include icon.html icon="fa-solid fa-users" %}Collaborators
 
 {% include list.html data="members" component="portrait" filters="role: collaborator" %}
 
-# {% include icon.html icon="fa-solid fa-users" %}Alumni
 
-{% include list.html data="members" component="portrait" filters="role: ^(honours_graduate.*)" %}
