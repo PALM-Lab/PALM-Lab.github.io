@@ -19,7 +19,7 @@ nav:
 
 {% include list.html data="members" component="portrait" filters="role: ^(honours_graduate.*)" %}
 
-{% include list.html data="members" component="portrait" filters="role: ^(intern.*)" %}
+{% include list.html data="members" component="portrait" filters="role: research_intern_alum" %}
 
 # {% include icon.html icon="fa-solid fa-users" %}Collaborators
 

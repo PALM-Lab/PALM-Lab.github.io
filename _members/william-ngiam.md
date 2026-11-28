@@ -12,7 +12,7 @@ links:
   website: https://williamngiam.github.io
 ---
 
-Dr William Ngiam is the lead researcher of the PALM Lab. He became a lecturer at the University of Adelaide in 2024.
+Dr William Ngiam is the lead researcher of the PALM Lab. He became a Lecturer at Adelaide University in June 2024.
 
 William completed his PhD at the University of Sydney with [Prof Alex Holcombe](https://scholar.google.com/citations?user=HHccoXsAAAAJ&hl=en), then was a postdoctoral researcher at the University of Chicago with [Prof Edward Awh and Prof Edward Vogel](https://awhvogellab.com/). 
 

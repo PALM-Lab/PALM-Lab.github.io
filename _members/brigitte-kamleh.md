@@ -8,7 +8,7 @@ links:
   email: brigitte.kamleh@student.adelaide.edu.au
 ---
 
-Yasmin completed their Honours research project in the PALM Lab in 2025 and received First Class Honours!
+Brigitte completed their Honours research project in the PALM Lab in 2025 and received First Class Honours!
 
 # Bio 
 

@@ -88,11 +88,11 @@ Learn more about the members of the PALM Lab!
 
 ## Recent updates
 
+**November 2026:** [Nevena](https://palm-lab.github.io/members/nevena-sorak.html) and Sam received First Class Honours! Nevena will continue as a PhD student – the first under William's primary supervision – looking at computational models of representational geometry in working memory.
+
 **January 2026:** The PALM Lab is now part of Adelaide University, following the merger between the University of Adelaide and University of South Australia.
 
-**November 2025:** [Yasmin](https://palm-lab.github.io/members/yasmin-isa.html) and [Brigitte](https://palm-lab.github.io/members/brigitte-kamleh.html) received First Class Honours! Congratulations!
-
-**March 2025:** The PALM Lab welcomes its inaugural Honours students, [Yasmin](https://palm-lab.github.io/members/yasmin-isa.html) and [Brigitte](https://palm-lab.github.io/members/brigitte-kamleh.html)!
+**2025:** The PALM Lab's inaugural Honours students,[Yasmin](https://palm-lab.github.io/members/yasmin-isa.html) and [Brigitte](https://palm-lab.github.io/members/brigitte-kamleh.html) received First Class Honours! Congratulations!
 
 **November 2024:** [Asha Doughty-Garside](https://palm-lab.github.io/members/asha-doughty-garside.html) joins as a summer research scholar! She will learn to code an experiment in jsPsych, testing how learning influences recall.
 
