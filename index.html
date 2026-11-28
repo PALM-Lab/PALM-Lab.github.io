@@ -37,6 +37,10 @@
 
 
 
+
+
+
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>PALM LAB</title>
@@ -49,13 +53,13 @@
 <meta property="og:title" content="">
 <meta property="og:site_title" content="PALM LAB">
 <meta property="og:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="og:url" content="">
+<meta property="og:url" content="https://palm-lab.github.io">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="">
 <meta property="twitter:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="twitter:url" content="">
+<meta property="twitter:url" content="https://palm-lab.github.io">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
 
@@ -76,7 +80,7 @@
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
     },
-    "url": ""
+    "url": "https://palm-lab.github.io"
   }
 </script>
 
@@ -90,9 +94,9 @@
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
-<link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="preload" as="style" onload="this.onload = null; this.rel = 'stylesheet';">
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
 <noscript>
-  <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
 </noscript>
 
   <!-- third party styles -->
@@ -156,6 +160,10 @@
 
   
     <link href="/_styles/dark-toggle.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/details.css" rel="stylesheet">
   
 
   
@@ -330,6 +338,8 @@
 
   
 
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -352,6 +362,8 @@
   <script src="/_scripts/search.js"></script>
 
   <script src="/_scripts/site-search.js"></script>
+
+  <script src="/_scripts/table-wrap.js"></script>
 
   <script src="/_scripts/tooltip.js"></script>
 
@@ -654,12 +666,12 @@
       </span>
     
     
-      <span class="title" data-tooltip="Home">
+      <span class="title-text" data-tooltip="Home">
         
-          <span>PALM LAB</span>
+          <span class="title">PALM LAB</span>
         
         
-          <span>Perception, Attention, Learning and Memory Lab at Adelaide University</span>
+          <span class="subtitle">Perception, Attention, Learning and Memory Lab at Adelaide University</span>
         
       </span>
     
@@ -714,11 +726,8 @@
   modify main content of page:
   - add section breaks
   - attach section properties
-  - wrap each table in div to allow for scrolling
   - filter out blank sections
 -->
-
-
 
 
 
@@ -743,9 +752,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="highlights">Highlights</h2>
@@ -829,18 +838,18 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="recent-updates">Recent updates</h2>
 
+<p><strong>November 2026:</strong> <a href="https://palm-lab.github.io/members/nevena-sorak.html">Nevena</a> and Sam received First Class Honours! Nevena will continue as a PhD student – the first under William’s primary supervision – looking at computational models of representational geometry in working memory.</p>
+
 <p><strong>January 2026:</strong> The PALM Lab is now part of Adelaide University, following the merger between the University of Adelaide and University of South Australia.</p>
 
-<p><strong>November 2025:</strong> <a href="https://palm-lab.github.io/members/yasmin-isa.html">Yasmin</a> and <a href="https://palm-lab.github.io/members/brigitte-kamleh.html">Brigitte</a> received First Class Honours! Congratulations!</p>
-
-<p><strong>March 2025:</strong> The PALM Lab welcomes its inaugural Honours students, <a href="https://palm-lab.github.io/members/yasmin-isa.html">Yasmin</a> and <a href="https://palm-lab.github.io/members/brigitte-kamleh.html">Brigitte</a>!</p>
+<p><strong>2025:</strong> The PALM Lab’s inaugural Honours students,<a href="https://palm-lab.github.io/members/yasmin-isa.html">Yasmin</a> and <a href="https://palm-lab.github.io/members/brigitte-kamleh.html">Brigitte</a> received First Class Honours! Congratulations!</p>
 
 <p><strong>November 2024:</strong> <a href="https://palm-lab.github.io/members/asha-doughty-garside.html">Asha Doughty-Garside</a> joins as a summer research scholar! She will learn to code an experiment in jsPsych, testing how learning influences recall.</p>
 
@@ -855,9 +864,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="acknowledgement-of-land">Acknowledgement of Land</h2>
@@ -871,9 +880,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <p>The PALM Lab’s logo was inspired by <a href="https://www.tailorbrands.com/logo-maker">Tailor Brands’s Logo Maker</a> and uses vector images of palm trees by <a href="https://www.freepik.com/free-vector/set-plant-tree-with-its-silhouette_9180852.htm#query=palm%20tree&amp;position=13&amp;from_view=keyword&amp;track=ais&amp;uuid=29b149a6-8653-4b2d-8d80-e2069c41792f">brgfx on Freepik</a>.</p>

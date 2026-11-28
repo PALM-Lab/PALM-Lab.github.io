@@ -37,6 +37,10 @@
 
 
 
+
+
+
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Projects | PALM LAB</title>
@@ -49,13 +53,13 @@
 <meta property="og:title" content="Projects">
 <meta property="og:site_title" content="PALM LAB">
 <meta property="og:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="og:url" content="">
+<meta property="og:url" content="https://palm-lab.github.io">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="Projects">
 <meta property="twitter:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="twitter:url" content="">
+<meta property="twitter:url" content="https://palm-lab.github.io">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
 
@@ -76,7 +80,7 @@
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
     },
-    "url": ""
+    "url": "https://palm-lab.github.io"
   }
 </script>
 
@@ -90,9 +94,9 @@
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
-<link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="preload" as="style" onload="this.onload = null; this.rel = 'stylesheet';">
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
 <noscript>
-  <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
 </noscript>
 
   <!-- third party styles -->
@@ -156,6 +160,10 @@
 
   
     <link href="/_styles/dark-toggle.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/details.css" rel="stylesheet">
   
 
   
@@ -330,6 +338,8 @@
 
   
 
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -352,6 +362,8 @@
   <script src="/_scripts/search.js"></script>
 
   <script src="/_scripts/site-search.js"></script>
+
+  <script src="/_scripts/table-wrap.js"></script>
 
   <script src="/_scripts/tooltip.js"></script>
 
@@ -654,12 +666,12 @@
       </span>
     
     
-      <span class="title" data-tooltip="Home">
+      <span class="title-text" data-tooltip="Home">
         
-          <span>PALM LAB</span>
+          <span class="title">PALM LAB</span>
         
         
-          <span>Perception, Attention, Learning and Memory Lab at Adelaide University</span>
+          <span class="subtitle">Perception, Attention, Learning and Memory Lab at Adelaide University</span>
         
       </span>
     
@@ -714,11 +726,8 @@
   modify main content of page:
   - add section breaks
   - attach section properties
-  - wrap each table in div to allow for scrolling
   - filter out blank sections
 -->
-
-
 
 
 
@@ -731,9 +740,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h1 id="-research-aims">
@@ -750,9 +759,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h1 id="-research-questions">
@@ -777,23 +786,39 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="featured-projects">Featured Projects</h2>
 
+<div class="tags">
+    
+      <a href='/projects/?search="tag:%20publication"' class="tag" data-tooltip='Show items with the tag "publication"'>
+        publication
+      </a>
+    
+      <a href='/projects/?search="tag:%20resource"' class="tag" data-tooltip='Show items with the tag "resource"'>
+        resource
+      </a>
+    
+      <a href='/projects/?search="tag:%20website"' class="tag" data-tooltip='Show items with the tag "website"'>
+        website
+      </a>
+    
+  </div>
+
 <div class="search-info"></div>
 
 <div class="card" data-style="">
-  <a href="https://osf.io/preprints/psyarxiv/fm9vz_v1" aria-label="The mental representation underlying cognition" class="card-image">
+  <a href="https://osf.io/preprints/psyarxiv/fm9vz_v3" aria-label="The mental representation underlying cognition" class="card-image">
     <img src="/images/projects/similarity_representation.png" alt="The mental representation underlying cognition" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
 
   <div class="card-text">
     
-      <a href="https://osf.io/preprints/psyarxiv/fm9vz_v1" class="card-title">
+      <a href="https://osf.io/preprints/psyarxiv/fm9vz_v3" class="card-title">
         The mental representation underlying cognition
     </a>
     
@@ -803,22 +828,24 @@
     
 
     
-      <p>How do we represent information in mind? Understanding this will help us evaluate how the attentional and working memory systems operate and build a complete cognitive model.</p>
+      <p>
+        How do we represent information in mind? Understanding this will help us evaluate how the attentional and working memory systems operate and build a complete cognitive model.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20representation%22" class="tag" data-tooltip='Show items with the tag "representation"'>
+      <a href='/projects/?search="tag:%20representation"' class="tag" data-tooltip='Show items with the tag "representation"'>
         representation
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20cognitive%20models%22" class="tag" data-tooltip='Show items with the tag "cognitive models"'>
-        cognitive models
+      <a href='/projects/?search="tag:%20cognitive-models"' class="tag" data-tooltip='Show items with the tag "cognitive-models"'>
+        cognitive-models
       </a>
     
   </div>
@@ -845,25 +872,27 @@
     
 
     
-      <p>The visual system can readily recognize and remember an object, rapidly binding its features (such as color, shape, orientation, etc.) into a single representation. It is not yet known how exactly this binding occurs. It is likely that the binding mechanism is a defining bottleneck of the visual processing hierarchy. We hope to make progress on “the binding problem” by using a novel whole-report task and building computational models of the object-based binding mechanism.</p>
+      <p>
+        The visual system can readily recognize and remember an object, rapidly binding its features (such as color, shape, orientation, etc.) into a single representation. It is not yet known how exactly this binding occurs. It is likely that the binding mechanism is a defining bottleneck of the visual processing hierarchy. We hope to make progress on “the binding problem” by using a novel whole-report task and building computational models of the object-based binding mechanism.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20feature%20binding%22" class="tag" data-tooltip='Show items with the tag "feature binding"'>
-        feature binding
+      <a href='/projects/?search="tag:%20feature-binding"' class="tag" data-tooltip='Show items with the tag "feature-binding"'>
+        feature-binding
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/projects/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20whole-report%22" class="tag" data-tooltip='Show items with the tag "whole-report"'>
+      <a href='/projects/?search="tag:%20whole-report"' class="tag" data-tooltip='Show items with the tag "whole-report"'>
         whole-report
       </a>
     
@@ -891,30 +920,32 @@
     
 
     
-      <p>There is a growing appreciation that our previous learning and experience can shape how we encode and represent information in mind. Our long-term memory system can readily shape how we attend to incoming visual information, at surprisingly early stages of visual processing. In particular, we are interested in how different types of learning may improve the efficiency of the visual working memory system, whether this is achieved by circumventing sharp capacity limits.</p>
+      <p>
+        There is a growing appreciation that our previous learning and experience can shape how we encode and represent information in mind. Our long-term memory system can readily shape how we attend to incoming visual information, at surprisingly early stages of visual processing. In particular, we are interested in how different types of learning may improve the efficiency of the visual working memory system, whether this is achieved by circumventing sharp capacity limits.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20learning%22" class="tag" data-tooltip='Show items with the tag "learning"'>
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
         learning
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20chunking%22" class="tag" data-tooltip='Show items with the tag "chunking"'>
+      <a href='/projects/?search="tag:%20chunking"' class="tag" data-tooltip='Show items with the tag "chunking"'>
         chunking
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20EEG%22" class="tag" data-tooltip='Show items with the tag "EEG"'>
-        EEG
+      <a href='/projects/?search="tag:%20eeg"' class="tag" data-tooltip='Show items with the tag "eeg"'>
+        eeg
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20multivariate%20decoding%22" class="tag" data-tooltip='Show items with the tag "multivariate decoding"'>
-        multivariate decoding
+      <a href='/projects/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
       </a>
     
   </div>
@@ -941,34 +972,132 @@
     
 
     
-      <p>Our visual system can track multiple moving objects quite well, but we are much less capable at when remembering the features of those moving objects. We hope to understand how our attentional system and the working memory interact, especially through the use of multivariate decoding.</p>
+      <p>
+        Our visual system can track multiple moving objects quite well, but we are much less capable at when remembering the features of those moving objects. We hope to understand how our attentional system and the working memory interact, especially through the use of multivariate decoding.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20tracking%22" class="tag" data-tooltip='Show items with the tag "tracking"'>
+      <a href='/projects/?search="tag:%20tracking"' class="tag" data-tooltip='Show items with the tag "tracking"'>
         tracking
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20attention%22" class="tag" data-tooltip='Show items with the tag "attention"'>
+      <a href='/projects/?search="tag:%20attention"' class="tag" data-tooltip='Show items with the tag "attention"'>
         attention
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20EEG%22" class="tag" data-tooltip='Show items with the tag "EEG"'>
-        EEG
+      <a href='/projects/?search="tag:%20eeg"' class="tag" data-tooltip='Show items with the tag "eeg"'>
+        eeg
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20multivariate%20decoding%22" class="tag" data-tooltip='Show items with the tag "multivariate decoding"'>
-        multivariate decoding
+      <a href='/projects/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/projects/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
+
+<div class="card" data-style="">
+  <a href="https://palm-lab.github.io/files/Ngiam_VSS2024.pdf" aria-label="Individual differences in attention and working memory" class="card-image">
+    <img src="/images/projects/individual_subjects_MDS_scaled.svg" alt="Individual differences in attention and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a href="https://palm-lab.github.io/files/Ngiam_VSS2024.pdf" class="card-title">
+        Individual differences in attention and working memory
+    </a>
+    
+
+    
+      <span class="card-subtitle">In what ways do people differ in their attention and working memory processing?</span>
+    
+
+    
+      <p>
+        Individuals vary in how well they can attend to and remember visual information – estimates of working memory capacity reliably correlate with scholastic and cognitive outcomes. In the current digital age, some believe attention spans are collectively worsening but the evidence so far is unclear. We hope to better understand what exactly drives individual differences in attention and working memory, so that we can find ways to boost performance in situations that demand attention.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20individual-differences"' class="tag" data-tooltip='Show items with the tag "individual-differences"'>
+        individual-differences
+      </a>
+    
+      <a href='/projects/?search="tag:%20attention"' class="tag" data-tooltip='Show items with the tag "attention"'>
+        attention
+      </a>
+    
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
+        learning
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
+
+<div class="card" data-style="">
+  <a aria-label="Probing the development of attention and working memory" class="card-image">
+    <img src="" alt="Probing the development of attention and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a class="card-title">
+        Probing the development of attention and working memory
+    </a>
+    
+
+    
+      <span class="card-subtitle">When does attention and working memory begin to develop and mature in childhood?</span>
+    
+
+    
+      <p>
+        Attention and working memory are reliable predictors of fluid intelligence and scholastic achievement. But when do these cognitive mechanisms that underlie attention and working memory develop in childhood? And when do they mature into adulthood? We hope to test whether children of different ages show spatial organization of their perception and cognition, and whether they quickly learn to ‘chunk’ and make use of their limited workspace.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20development"' class="tag" data-tooltip='Show items with the tag "development"'>
+        development
+      </a>
+    
+      <a href='/projects/?search="tag:%20chunking"' class="tag" data-tooltip='Show items with the tag "chunking"'>
+        chunking
+      </a>
+    
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
+        learning
       </a>
     
   </div>
@@ -985,12 +1114,212 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="more">More</h2>
+
+<div class="card" data-style="small">
+  <a href="https://osf.io/preprints/psyarxiv/fm9vz_v3" aria-label="The mental representation underlying cognition" class="card-image">
+    <img src="/images/projects/similarity_representation.png" alt="The mental representation underlying cognition" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a href="https://osf.io/preprints/psyarxiv/fm9vz_v3" class="card-title">
+        The mental representation underlying cognition
+    </a>
+    
+
+    
+      <span class="card-subtitle">How is information represented in mind and brain?</span>
+    
+
+    
+      <p>
+        How do we represent information in mind? Understanding this will help us evaluate how the attentional and working memory systems operate and build a complete cognitive model.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20representation"' class="tag" data-tooltip='Show items with the tag "representation"'>
+        representation
+      </a>
+    
+      <a href='/projects/?search="tag:%20cognitive-models"' class="tag" data-tooltip='Show items with the tag "cognitive-models"'>
+        cognitive-models
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
+
+<div class="card" data-style="small">
+  <a href="https://williamngiam.github.io/files/VSS2022.pdf" aria-label="The feature binding problem" class="card-image">
+    <img src="/images/projects/conjunction_whole-report.gif" alt="The feature binding problem" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a href="https://williamngiam.github.io/files/VSS2022.pdf" class="card-title">
+        The feature binding problem
+    </a>
+    
+
+    
+      <span class="card-subtitle">How do we bind the various features of an object in working memory?</span>
+    
+
+    
+      <p>
+        The visual system can readily recognize and remember an object, rapidly binding its features (such as color, shape, orientation, etc.) into a single representation. It is not yet known how exactly this binding occurs. It is likely that the binding mechanism is a defining bottleneck of the visual processing hierarchy. We hope to make progress on “the binding problem” by using a novel whole-report task and building computational models of the object-based binding mechanism.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20feature-binding"' class="tag" data-tooltip='Show items with the tag "feature-binding"'>
+        feature-binding
+      </a>
+    
+      <a href='/projects/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
+        pointers
+      </a>
+    
+      <a href='/projects/?search="tag:%20whole-report"' class="tag" data-tooltip='Show items with the tag "whole-report"'>
+        whole-report
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
+
+<div class="card" data-style="small">
+  <a href="https://williamngiam.github.io/files/OPAM2023.pdf" aria-label="When perception is shaped by experience" class="card-image">
+    <img src="/images/mvChunks.png" alt="When perception is shaped by experience" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a href="https://williamngiam.github.io/files/OPAM2023.pdf" class="card-title">
+        When perception is shaped by experience
+    </a>
+    
+
+    
+      <span class="card-subtitle">How does learning change how we attend to and store information?</span>
+    
+
+    
+      <p>
+        There is a growing appreciation that our previous learning and experience can shape how we encode and represent information in mind. Our long-term memory system can readily shape how we attend to incoming visual information, at surprisingly early stages of visual processing. In particular, we are interested in how different types of learning may improve the efficiency of the visual working memory system, whether this is achieved by circumventing sharp capacity limits.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
+        learning
+      </a>
+    
+      <a href='/projects/?search="tag:%20chunking"' class="tag" data-tooltip='Show items with the tag "chunking"'>
+        chunking
+      </a>
+    
+      <a href='/projects/?search="tag:%20eeg"' class="tag" data-tooltip='Show items with the tag "eeg"'>
+        eeg
+      </a>
+    
+      <a href='/projects/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
+
+<div class="card" data-style="small">
+  <a href="https://williamngiam.github.io/files/CNS2024.pdf" aria-label="Attentional tracking and visual working memory" class="card-image">
+    <img src="/images/projects/boston_dynamics.gif" alt="Attentional tracking and visual working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  </a>
+
+  <div class="card-text">
+    
+      <a href="https://williamngiam.github.io/files/CNS2024.pdf" class="card-title">
+        Attentional tracking and visual working memory
+    </a>
+    
+
+    
+      <span class="card-subtitle">How does the motion of an object influence neural measures of working memory?</span>
+    
+
+    
+      <p>
+        Our visual system can track multiple moving objects quite well, but we are much less capable at when remembering the features of those moving objects. We hope to understand how our attentional system and the working memory interact, especially through the use of multivariate decoding.
+
+      </p>
+    
+
+    
+      
+
+
+  <div class="tags">
+    
+      <a href='/projects/?search="tag:%20tracking"' class="tag" data-tooltip='Show items with the tag "tracking"'>
+        tracking
+      </a>
+    
+      <a href='/projects/?search="tag:%20attention"' class="tag" data-tooltip='Show items with the tag "attention"'>
+        attention
+      </a>
+    
+      <a href='/projects/?search="tag:%20eeg"' class="tag" data-tooltip='Show items with the tag "eeg"'>
+        eeg
+      </a>
+    
+      <a href='/projects/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
+      </a>
+    
+      <a href='/projects/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
+        pointers
+      </a>
+    
+  </div>
+
+
+    
+  </div>
+</div>
 
 <div class="card" data-style="small">
   <a href="https://palm-lab.github.io/files/Ngiam_VSS2024.pdf" aria-label="Individual differences in attention and working memory" class="card-image">
@@ -1009,25 +1338,27 @@
     
 
     
-      <p>Individuals vary in how well they can attend to and remember visual information – estimates of working memory capacity reliably correlate with scholastic and cognitive outcomes. In the current digital age, some believe attention spans are collectively worsening but the evidence so far is unclear. We hope to better understand what exactly drives individual differences in attention and working memory, so that we can find ways to boost performance in situations that demand attention.</p>
+      <p>
+        Individuals vary in how well they can attend to and remember visual information – estimates of working memory capacity reliably correlate with scholastic and cognitive outcomes. In the current digital age, some believe attention spans are collectively worsening but the evidence so far is unclear. We hope to better understand what exactly drives individual differences in attention and working memory, so that we can find ways to boost performance in situations that demand attention.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20individual%20differences%22" class="tag" data-tooltip='Show items with the tag "individual differences"'>
-        individual differences
+      <a href='/projects/?search="tag:%20individual-differences"' class="tag" data-tooltip='Show items with the tag "individual-differences"'>
+        individual-differences
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20attention%22" class="tag" data-tooltip='Show items with the tag "attention"'>
+      <a href='/projects/?search="tag:%20attention"' class="tag" data-tooltip='Show items with the tag "attention"'>
         attention
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20learning%22" class="tag" data-tooltip='Show items with the tag "learning"'>
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
         learning
       </a>
     
@@ -1055,25 +1386,27 @@
     
 
     
-      <p>Attention and working memory are reliable predictors of fluid intelligence and scholastic achievement. But when do these cognitive mechanisms that underlie attention and working memory develop in childhood? And when do they mature into adulthood? We hope to test whether children of different ages show spatial organization of their perception and cognition, and whether they quickly learn to ‘chunk’ and make use of their limited workspace.</p>
+      <p>
+        Attention and working memory are reliable predictors of fluid intelligence and scholastic achievement. But when do these cognitive mechanisms that underlie attention and working memory develop in childhood? And when do they mature into adulthood? We hope to test whether children of different ages show spatial organization of their perception and cognition, and whether they quickly learn to ‘chunk’ and make use of their limited workspace.
 
+      </p>
     
 
     
       
 
 
-  <div class="tags" data-link="https://palm-lab.github.io/projects/">
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20development%22" class="tag" data-tooltip='Show items with the tag "development"'>
+      <a href='/projects/?search="tag:%20development"' class="tag" data-tooltip='Show items with the tag "development"'>
         development
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20chunking%22" class="tag" data-tooltip='Show items with the tag "chunking"'>
+      <a href='/projects/?search="tag:%20chunking"' class="tag" data-tooltip='Show items with the tag "chunking"'>
         chunking
       </a>
     
-      <a href="https://palm-lab.github.io/projects/?search=%22tag:%20learning%22" class="tag" data-tooltip='Show items with the tag "learning"'>
+      <a href='/projects/?search="tag:%20learning"' class="tag" data-tooltip='Show items with the tag "learning"'>
         learning
       </a>
     

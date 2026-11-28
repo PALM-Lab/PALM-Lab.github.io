@@ -37,6 +37,10 @@
 
 
 
+
+
+
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Publications | PALM LAB</title>
@@ -49,13 +53,13 @@
 <meta property="og:title" content="Publications">
 <meta property="og:site_title" content="PALM LAB">
 <meta property="og:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="og:url" content="">
+<meta property="og:url" content="https://palm-lab.github.io">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="Publications">
 <meta property="twitter:description" content="Perception, Attention, Learning and Memory Lab at Adelaide University. A computational cognitive neuroscience lab studying attention and working memory lead by Dr William Ngiam at Adelaide University.">
-<meta property="twitter:url" content="">
+<meta property="twitter:url" content="https://palm-lab.github.io">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
 
@@ -76,7 +80,7 @@
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
     },
-    "url": ""
+    "url": "https://palm-lab.github.io"
   }
 </script>
 
@@ -90,9 +94,9 @@
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
-<link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="preload" as="style" onload="this.onload = null; this.rel = 'stylesheet';">
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
 <noscript>
-  <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
 </noscript>
 
   <!-- third party styles -->
@@ -156,6 +160,10 @@
 
   
     <link href="/_styles/dark-toggle.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/details.css" rel="stylesheet">
   
 
   
@@ -330,6 +338,8 @@
 
   
 
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -352,6 +362,8 @@
   <script src="/_scripts/search.js"></script>
 
   <script src="/_scripts/site-search.js"></script>
+
+  <script src="/_scripts/table-wrap.js"></script>
 
   <script src="/_scripts/tooltip.js"></script>
 
@@ -654,12 +666,12 @@
       </span>
     
     
-      <span class="title" data-tooltip="Home">
+      <span class="title-text" data-tooltip="Home">
         
-          <span>PALM LAB</span>
+          <span class="title">PALM LAB</span>
         
         
-          <span>Perception, Attention, Learning and Memory Lab at Adelaide University</span>
+          <span class="subtitle">Perception, Attention, Learning and Memory Lab at Adelaide University</span>
         
       </span>
     
@@ -714,11 +726,8 @@
   modify main content of page:
   - add section breaks
   - attach section properties
-  - wrap each table in div to allow for scrolling
   - filter out blank sections
 -->
-
-
 
 
 
@@ -737,45 +746,47 @@
 
 <h2 id="recent-publications">Recent Publications</h2>
 
-<div class="citation">
-  
-    <a href="https://doi.org/hcctr9" class="citation-image" aria-label="Model-based evidence for task-dependent representations in psychological similarity and working memory">
-      <img src="/images/projects/similarity_representation.png" alt="Model-based evidence for task-dependent representations in psychological similarity and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-regular fa-eye"></i>
-
-    <a href="https://doi.org/hcctr9" class="citation-title">
-      Model-based evidence for task-dependent representations in psychological similarity and working memory
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William. X. Q. Ngiam, Michael D. Lee
-    </div>
-
-    <div class="citation-details">
-      Center for Open Science
-        ·  
-      03 Jul 2026
-        ·  
-      doi:10.31234/osf.io/fm9vz_v3
-    </div>
-
+      <a href="https://doi.org/hcctr9" class="citation-image" aria-label="Model-based evidence for task-dependent representations in psychological similarity and working memory">
+        <img src="/images/projects/similarity_representation.png" alt="Model-based evidence for task-dependent representations in psychological similarity and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Using Bayesian generative modeling, we recover the cognitive representation underlying three tasks. We show that similarity comparisons and memory reproduction do not share the same representation.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-regular fa-eye"></i>
+
+      <a href="https://doi.org/hcctr9" class="citation-title">
+        Model-based evidence for task-dependent representations in psychological similarity and working memory
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William. X. Q. Ngiam, Michael D. Lee
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Center for Open Science</span>
+         · 
+        <span class="citation-date">03 Jul 2026</span>
+         · 
+        <span class="citation-id">doi:10.31234/osf.io/fm9vz_v3</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Using Bayesian generative modeling, we recover the cognitive representation underlying three tasks. We show that similarity comparisons and memory reproduction do not share the same representation.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -789,8 +800,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -804,79 +815,82 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20cognitive%20modeling%22" class="tag" data-tooltip='Show items with the tag "cognitive modeling"'>
-        cognitive modeling
+      <a href='/research/?search="tag:%20cognitive-modeling"' class="tag" data-tooltip='Show items with the tag "cognitive-modeling"'>
+        cognitive-modeling
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20psychological%20similarity%22" class="tag" data-tooltip='Show items with the tag "psychological similarity"'>
-        psychological similarity
+      <a href='/research/?search="tag:%20psychological-similarity"' class="tag" data-tooltip='Show items with the tag "psychological-similarity"'>
+        psychological-similarity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20memory%20reproduction%22" class="tag" data-tooltip='Show items with the tag "memory reproduction"'>
-        memory reproduction
+      <a href='/research/?search="tag:%20memory-reproduction"' class="tag" data-tooltip='Show items with the tag "memory-reproduction"'>
+        memory-reproduction
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/g94b93" class="citation-image" aria-label="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task">
-      <img src="/images/projects/boston_dynamics.gif" alt="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/g94b93" class="citation-title">
-      Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      Piotr Styrkowiec, William. X. Q. Ngiam, Will Epstein, Ron Gneezy, Henry M. Jones, Edward Awh, Edward K. Vogel
-    </div>
-
-    <div class="citation-details">
-      Journal of Cognitive Neuroscience
-        ·  
-      03 Sep 2025
-        ·  
-      doi:10.1162/jocn.a.96
-    </div>
-
+      <a href="https://doi.org/g94b93" class="citation-image" aria-label="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task">
+        <img src="/images/projects/boston_dynamics.gif" alt="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          In a novel task combining multiple-object tracking with whole-report, Piotr and William examine how the contralateral delay activity (an event-related potential shown tracking load and working memory load in separate tasks) reacts in the combined task.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/g94b93" class="citation-title">
+        Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Piotr Styrkowiec, William. X. Q. Ngiam, Will Epstein, Ron Gneezy, Henry M. Jones, Edward Awh, Edward K. Vogel
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Cognitive Neuroscience</span>
+         · 
+        <span class="citation-date">03 Sep 2025</span>
+         · 
+        <span class="citation-id">doi:10.1162/jocn.a.96</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            In a novel task combining multiple-object tracking with whole-report, Piotr and William examine how the contralateral delay activity (an event-related potential shown tracking load and working memory load in separate tasks) reacts in the combined task.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -890,8 +904,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -905,8 +919,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -920,75 +934,78 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20contralateral%20delay%20activity%22" class="tag" data-tooltip='Show items with the tag "contralateral delay activity"'>
-        contralateral delay activity
+      <a href='/research/?search="tag:%20contralateral-delay-activity"' class="tag" data-tooltip='Show items with the tag "contralateral-delay-activity"'>
+        contralateral-delay-activity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20multiple-object%20tracking%22" class="tag" data-tooltip='Show items with the tag "multiple-object tracking"'>
-        multiple-object tracking
+      <a href='/research/?search="tag:%20multiple-object-tracking"' class="tag" data-tooltip='Show items with the tag "multiple-object-tracking"'>
+        multiple-object-tracking
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gs9vbk" class="citation-image" aria-label="Object-based encoding constrains storage in visual working memory.">
-      <img src="/images/conjunction_whole-report.png" alt="Object-based encoding constrains storage in visual working memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gs9vbk" class="citation-title">
-      Object-based encoding constrains storage in visual working memory.
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, Krystian B. Loetscher, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Journal of Experimental Psychology: General
-        ·  
-      11 Sep 2023
-        ·  
-      doi:10.1037/xge0001479
-    </div>
-
+      <a href="https://doi.org/gs9vbk" class="citation-image" aria-label="Object-based encoding constrains storage in visual working memory.">
+        <img src="/images/conjunction_whole-report.png" alt="Object-based encoding constrains storage in visual working memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Using a new ‘conjunction whole-report’ paradigm, we find that visual working memory is limited by object-based encoding, but that features can also be independently lost from the memory for an item. We developed a computational model that captures both feature-based and object-based effects.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gs9vbk" class="citation-title">
+        Object-based encoding constrains storage in visual working memory.
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, Krystian B. Loetscher, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Experimental Psychology: General</span>
+         · 
+        <span class="citation-date">11 Sep 2023</span>
+         · 
+        <span class="citation-id">doi:10.1037/xge0001479</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Using a new ‘conjunction whole-report’ paradigm, we find that visual working memory is limited by object-based encoding, but that features can also be independently lost from the memory for an item. We developed a computational model that captures both feature-based and object-based effects.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1002,8 +1019,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1017,8 +1034,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1032,79 +1049,82 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20whole-report%22" class="tag" data-tooltip='Show items with the tag "whole-report"'>
+      <a href='/research/?search="tag:%20whole-report"' class="tag" data-tooltip='Show items with the tag "whole-report"'>
         whole-report
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20computational%20modeling%22" class="tag" data-tooltip='Show items with the tag "computational modeling"'>
-        computational modeling
+      <a href='/research/?search="tag:%20computational-modeling"' class="tag" data-tooltip='Show items with the tag "computational-modeling"'>
+        computational-modeling
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20capacity%20limits%22" class="tag" data-tooltip='Show items with the tag "capacity limits"'>
-        capacity limits
+      <a href='/research/?search="tag:%20capacity-limits"' class="tag" data-tooltip='Show items with the tag "capacity-limits"'>
+        capacity-limits
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gsnz35" class="citation-image" aria-label="Mapping visual working memory models to a theoretical framework">
-      <img src="/images/theory_map.png" alt="Mapping visual working memory models to a theoretical framework" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gsnz35" class="citation-title">
-      Mapping visual working memory models to a theoretical framework
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam
-    </div>
-
-    <div class="citation-details">
-      Psychonomic Bulletin &amp; Review
-        ·  
-      28 Aug 2023
-        ·  
-      doi:10.3758/s13423-023-02356-5
-    </div>
-
+      <a href="https://doi.org/gsnz35" class="citation-image" aria-label="Mapping visual working memory models to a theoretical framework">
+        <img src="/images/theory_map.png" alt="Mapping visual working memory models to a theoretical framework" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          A review comparing and contrasting current theories and models of visual working memory, leading to a ‘theory map’. The hope is that the theory map provides a common space to better discuss various empirical phenomena and move towards a model-based approach to research visual working memory.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gsnz35" class="citation-title">
+        Mapping visual working memory models to a theoretical framework
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Psychonomic Bulletin &amp; Review</span>
+         · 
+        <span class="citation-date">28 Aug 2023</span>
+         · 
+        <span class="citation-id">doi:10.3758/s13423-023-02356-5</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            A review comparing and contrasting current theories and models of visual working memory, leading to a ‘theory map’. The hope is that the theory map provides a common space to better discuss various empirical phenomena and move towards a model-based approach to research visual working memory.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1118,8 +1138,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1133,33 +1153,34 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20theory%20map%22" class="tag" data-tooltip='Show items with the tag "theory map"'>
-        theory map
+      <a href='/research/?search="tag:%20theory-map"' class="tag" data-tooltip='Show items with the tag "theory-map"'>
+        theory-map
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
   </section>
@@ -1170,9 +1191,9 @@
 
   <section class="background" data-size="page">
     <!--
-  background: ;
-  dark: ;
-  size: ;
+  <background></background>
+  <dark></dark>
+  <size></size>
 -->
 
 <h2 id="all">All</h2>
@@ -1188,45 +1209,47 @@
 
 <h3 id="2026">2026</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/hcctr9" class="citation-image" aria-label="Model-based evidence for task-dependent representations in psychological similarity and working memory">
-      <img src="/images/projects/similarity_representation.png" alt="Model-based evidence for task-dependent representations in psychological similarity and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-regular fa-eye"></i>
-
-    <a href="https://doi.org/hcctr9" class="citation-title">
-      Model-based evidence for task-dependent representations in psychological similarity and working memory
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William. X. Q. Ngiam, Michael D. Lee
-    </div>
-
-    <div class="citation-details">
-      Center for Open Science
-        ·  
-      03 Jul 2026
-        ·  
-      doi:10.31234/osf.io/fm9vz_v3
-    </div>
-
+      <a href="https://doi.org/hcctr9" class="citation-image" aria-label="Model-based evidence for task-dependent representations in psychological similarity and working memory">
+        <img src="/images/projects/similarity_representation.png" alt="Model-based evidence for task-dependent representations in psychological similarity and working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Using Bayesian generative modeling, we recover the cognitive representation underlying three tasks. We show that similarity comparisons and memory reproduction do not share the same representation.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-regular fa-eye"></i>
+
+      <a href="https://doi.org/hcctr9" class="citation-title">
+        Model-based evidence for task-dependent representations in psychological similarity and working memory
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William. X. Q. Ngiam, Michael D. Lee
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Center for Open Science</span>
+         · 
+        <span class="citation-date">03 Jul 2026</span>
+         · 
+        <span class="citation-id">doi:10.31234/osf.io/fm9vz_v3</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Using Bayesian generative modeling, we recover the cognitive representation underlying three tasks. We show that similarity comparisons and memory reproduction do not share the same representation.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1240,8 +1263,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1255,79 +1278,82 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20cognitive%20modeling%22" class="tag" data-tooltip='Show items with the tag "cognitive modeling"'>
-        cognitive modeling
+      <a href='/research/?search="tag:%20cognitive-modeling"' class="tag" data-tooltip='Show items with the tag "cognitive-modeling"'>
+        cognitive-modeling
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20psychological%20similarity%22" class="tag" data-tooltip='Show items with the tag "psychological similarity"'>
-        psychological similarity
+      <a href='/research/?search="tag:%20psychological-similarity"' class="tag" data-tooltip='Show items with the tag "psychological-similarity"'>
+        psychological-similarity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20memory%20reproduction%22" class="tag" data-tooltip='Show items with the tag "memory reproduction"'>
-        memory reproduction
+      <a href='/research/?search="tag:%20memory-reproduction"' class="tag" data-tooltip='Show items with the tag "memory-reproduction"'>
+        memory-reproduction
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/hcctvd" class="citation-image" aria-label="Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli">
-      <img src="" alt="Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/hcctvd" class="citation-title">
-      Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      Woohyeuk Chang, Will Epstein, Henry Jones, William X. Q. Ngiam, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Journal of Cognitive Neuroscience
-        ·  
-      01 Jul 2026
-        ·  
-      doi:10.1162/JOCN.a.2522
-    </div>
-
+      <a href="https://doi.org/hcctvd" class="citation-image" aria-label="Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli">
+        <img src="" alt="Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Multivariate decoding of working memory load generalises between words and colors, supporting a common pointer signal.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hcctvd" class="citation-title">
+        Content-Independent Pointers Mediate Working Memory Storage for Both Visual and Verbal Stimuli
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Woohyeuk Chang, Will Epstein, Henry Jones, William X. Q. Ngiam, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Cognitive Neuroscience</span>
+         · 
+        <span class="citation-date">01 Jul 2026</span>
+         · 
+        <span class="citation-id">doi:10.1162/JOCN.a.2522</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Multivariate decoding of working memory load generalises between words and colors, supporting a common pointer signal.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1341,71 +1367,74 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20multivariate%20decoding%22" class="tag" data-tooltip='Show items with the tag "multivariate decoding"'>
-        multivariate decoding
+      <a href='/research/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/hcctsb" class="citation-image" aria-label="“Endless Mind-Numbing Slop”: A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention">
-      <img src="/images/projects/thematic_map.png" alt="“Endless Mind-Numbing Slop”: A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/hcctsb" class="citation-title">
-      “Endless Mind-Numbing Slop”: A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William. X. Q. Ngiam, Natasha van Antwerpen, Ella K. Moeck, Carly R. Stagg
-    </div>
-
-    <div class="citation-details">
-      Collabra: Psychology
-        ·  
-      18 May 2026
-        ·  
-      doi:10.1525/collabra.161934
-    </div>
-
+      <a href="https://doi.org/hcctsb" class="citation-image" aria-label="Endless Mind-Numbing Slop : A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention">
+        <img src="/images/projects/thematic_map.png" alt="Endless Mind-Numbing Slop : A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          A qualitative analysis of relevant subreddits exploring the perceived impact of digital technology on attention spans.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hcctsb" class="citation-title">
+        “Endless Mind-Numbing Slop”: A Qualitative Analysis of the Perceived Impact of Digital Technology on Attention
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William. X. Q. Ngiam, Natasha van Antwerpen, Ella K. Moeck, Carly R. Stagg
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Collabra: Psychology</span>
+         · 
+        <span class="citation-date">18 May 2026</span>
+         · 
+        <span class="citation-id">doi:10.1525/collabra.161934</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            A qualitative analysis of relevant subreddits exploring the perceived impact of digital technology on attention spans.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1419,73 +1448,76 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20digital%20technology%22" class="tag" data-tooltip='Show items with the tag "digital technology"'>
-        digital technology
+      <a href='/research/?search="tag:%20digital-technology"' class="tag" data-tooltip='Show items with the tag "digital-technology"'>
+        digital-technology
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20attention%20spans%22" class="tag" data-tooltip='Show items with the tag "attention spans"'>
-        attention spans
+      <a href='/research/?search="tag:%20attention-spans"' class="tag" data-tooltip='Show items with the tag "attention-spans"'>
+        attention-spans
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2025">2025</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/g94b93" class="citation-image" aria-label="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task">
-      <img src="/images/projects/boston_dynamics.gif" alt="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/g94b93" class="citation-title">
-      Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      Piotr Styrkowiec, William. X. Q. Ngiam, Will Epstein, Ron Gneezy, Henry M. Jones, Edward Awh, Edward K. Vogel
-    </div>
-
-    <div class="citation-details">
-      Journal of Cognitive Neuroscience
-        ·  
-      03 Sep 2025
-        ·  
-      doi:10.1162/jocn.a.96
-    </div>
-
+      <a href="https://doi.org/g94b93" class="citation-image" aria-label="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task">
+        <img src="/images/projects/boston_dynamics.gif" alt="Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          In a novel task combining multiple-object tracking with whole-report, Piotr and William examine how the contralateral delay activity (an event-related potential shown tracking load and working memory load in separate tasks) reacts in the combined task.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/g94b93" class="citation-title">
+        Item-based Parsing of Dynamic Scenes in a Combined Attentional Tracking and Working Memory Task
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Piotr Styrkowiec, William. X. Q. Ngiam, Will Epstein, Ron Gneezy, Henry M. Jones, Edward Awh, Edward K. Vogel
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Cognitive Neuroscience</span>
+         · 
+        <span class="citation-date">03 Sep 2025</span>
+         · 
+        <span class="citation-id">doi:10.1162/jocn.a.96</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            In a novel task combining multiple-object tracking with whole-report, Piotr and William examine how the contralateral delay activity (an event-related potential shown tracking load and working memory load in separate tasks) reacts in the combined task.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1499,8 +1531,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1514,8 +1546,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1529,77 +1561,80 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20contralateral%20delay%20activity%22" class="tag" data-tooltip='Show items with the tag "contralateral delay activity"'>
-        contralateral delay activity
+      <a href='/research/?search="tag:%20contralateral-delay-activity"' class="tag" data-tooltip='Show items with the tag "contralateral-delay-activity"'>
+        contralateral-delay-activity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20multiple-object%20tracking%22" class="tag" data-tooltip='Show items with the tag "multiple-object tracking"'>
-        multiple-object tracking
+      <a href='/research/?search="tag:%20multiple-object-tracking"' class="tag" data-tooltip='Show items with the tag "multiple-object-tracking"'>
+        multiple-object-tracking
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2024">2024</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gt8hj2" class="citation-image" aria-label="Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory">
-      <img src="/images/jones_psychsci.png" alt="Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gt8hj2" class="citation-title">
-      Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      Henry M. Jones, Gisella K. Diaz, William X. Q. Ngiam, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Psychological Science
-        ·  
-      19 Aug 2024
-        ·  
-      doi:10.1177/09567976241263002
-    </div>
-
+      <a href="https://doi.org/gt8hj2" class="citation-image" aria-label="Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory">
+        <img src="/images/jones_psychsci.png" alt="Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Using multivariate decoding, Henry Jones shows that neural signals for the number of items stored in working memory are insensitive to breadth and position of spatial attention. This suggests that while related, spatial attention is functionally dissociable from the selection and maintenace of information in mind.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gt8hj2" class="citation-title">
+        Electroencephalogram Decoding Reveals Distinct Processes for Directing Spatial Attention and Encoding Into Working Memory
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Henry M. Jones, Gisella K. Diaz, William X. Q. Ngiam, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Psychological Science</span>
+         · 
+        <span class="citation-date">19 Aug 2024</span>
+         · 
+        <span class="citation-id">doi:10.1177/09567976241263002</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Using multivariate decoding, Henry Jones shows that neural signals for the number of items stored in working memory are insensitive to breadth and position of spatial attention. This suggests that while related, spatial attention is functionally dissociable from the selection and maintenace of information in mind.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1613,8 +1648,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1628,81 +1663,84 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20multivariate%20decoding%22" class="tag" data-tooltip='Show items with the tag "multivariate decoding"'>
-        multivariate decoding
+      <a href='/research/?search="tag:%20multivariate-decoding"' class="tag" data-tooltip='Show items with the tag "multivariate-decoding"'>
+        multivariate-decoding
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20spatial%20attention%22" class="tag" data-tooltip='Show items with the tag "spatial attention"'>
-        spatial attention
+      <a href='/research/?search="tag:%20spatial-attention"' class="tag" data-tooltip='Show items with the tag "spatial-attention"'>
+        spatial-attention
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2023">2023</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gs9vbk" class="citation-image" aria-label="Object-based encoding constrains storage in visual working memory.">
-      <img src="/images/conjunction_whole-report.png" alt="Object-based encoding constrains storage in visual working memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gs9vbk" class="citation-title">
-      Object-based encoding constrains storage in visual working memory.
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, Krystian B. Loetscher, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Journal of Experimental Psychology: General
-        ·  
-      11 Sep 2023
-        ·  
-      doi:10.1037/xge0001479
-    </div>
-
+      <a href="https://doi.org/gs9vbk" class="citation-image" aria-label="Object-based encoding constrains storage in visual working memory.">
+        <img src="/images/conjunction_whole-report.png" alt="Object-based encoding constrains storage in visual working memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Using a new ‘conjunction whole-report’ paradigm, we find that visual working memory is limited by object-based encoding, but that features can also be independently lost from the memory for an item. We developed a computational model that captures both feature-based and object-based effects.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gs9vbk" class="citation-title">
+        Object-based encoding constrains storage in visual working memory.
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, Krystian B. Loetscher, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Experimental Psychology: General</span>
+         · 
+        <span class="citation-date">11 Sep 2023</span>
+         · 
+        <span class="citation-id">doi:10.1037/xge0001479</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Using a new ‘conjunction whole-report’ paradigm, we find that visual working memory is limited by object-based encoding, but that features can also be independently lost from the memory for an item. We developed a computational model that captures both feature-based and object-based effects.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1716,8 +1754,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1731,8 +1769,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1746,79 +1784,82 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20whole-report%22" class="tag" data-tooltip='Show items with the tag "whole-report"'>
+      <a href='/research/?search="tag:%20whole-report"' class="tag" data-tooltip='Show items with the tag "whole-report"'>
         whole-report
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20computational%20modeling%22" class="tag" data-tooltip='Show items with the tag "computational modeling"'>
-        computational modeling
+      <a href='/research/?search="tag:%20computational-modeling"' class="tag" data-tooltip='Show items with the tag "computational-modeling"'>
+        computational-modeling
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20capacity%20limits%22" class="tag" data-tooltip='Show items with the tag "capacity limits"'>
-        capacity limits
+      <a href='/research/?search="tag:%20capacity-limits"' class="tag" data-tooltip='Show items with the tag "capacity-limits"'>
+        capacity-limits
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gsnz35" class="citation-image" aria-label="Mapping visual working memory models to a theoretical framework">
-      <img src="/images/theory_map.png" alt="Mapping visual working memory models to a theoretical framework" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gsnz35" class="citation-title">
-      Mapping visual working memory models to a theoretical framework
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam
-    </div>
-
-    <div class="citation-details">
-      Psychonomic Bulletin &amp; Review
-        ·  
-      28 Aug 2023
-        ·  
-      doi:10.3758/s13423-023-02356-5
-    </div>
-
+      <a href="https://doi.org/gsnz35" class="citation-image" aria-label="Mapping visual working memory models to a theoretical framework">
+        <img src="/images/theory_map.png" alt="Mapping visual working memory models to a theoretical framework" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          A review comparing and contrasting current theories and models of visual working memory, leading to a ‘theory map’. The hope is that the theory map provides a common space to better discuss various empirical phenomena and move towards a model-based approach to research visual working memory.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gsnz35" class="citation-title">
+        Mapping visual working memory models to a theoretical framework
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Psychonomic Bulletin &amp; Review</span>
+         · 
+        <span class="citation-date">28 Aug 2023</span>
+         · 
+        <span class="citation-id">doi:10.3758/s13423-023-02356-5</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            A review comparing and contrasting current theories and models of visual working memory, leading to a ‘theory map’. The hope is that the theory map provides a common space to better discuss various empirical phenomena and move towards a model-based approach to research visual working memory.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1832,8 +1873,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1847,77 +1888,80 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20theory%20map%22" class="tag" data-tooltip='Show items with the tag "theory map"'>
-        theory map
+      <a href='/research/?search="tag:%20theory-map"' class="tag" data-tooltip='Show items with the tag "theory-map"'>
+        theory-map
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20pointers%22" class="tag" data-tooltip='Show items with the tag "pointers"'>
+      <a href='/research/?search="tag:%20pointers"' class="tag" data-tooltip='Show items with the tag "pointers"'>
         pointers
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20representations%22" class="tag" data-tooltip='Show items with the tag "representations"'>
+      <a href='/research/?search="tag:%20representations"' class="tag" data-tooltip='Show items with the tag "representations"'>
         representations
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2022">2022</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gs9vbm" class="citation-image" aria-label="Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory">
-      <img src="/images/guess_bands.png" alt="Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gs9vbm" class="citation-title">
-      Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, Joshua J. Foster, Kirsten C. S. Adam, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Attention, Perception, &amp; Psychophysics
-        ·  
-      20 Dec 2022
-        ·  
-      doi:10.3758/s13414-022-02631-y
-    </div>
-
+      <a href="https://doi.org/gs9vbm" class="citation-image" aria-label="Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory">
+        <img src="/images/guess_bands.png" alt="Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          We developed a paradigm that leads to distinct patterns of responses produced by imprecise memories, and produced by guesses. We find clear evidence for guessing, in line with the notion of an item limit in visual working memory, but also suggest a resource-based model that can explain the observed results.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gs9vbm" class="citation-title">
+        Distinguishing guesses from fuzzy memories: Further evidence for item limits in visual working memory
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, Joshua J. Foster, Kirsten C. S. Adam, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Attention, Perception, &amp; Psychophysics</span>
+         · 
+        <span class="citation-date">20 Dec 2022</span>
+         · 
+        <span class="citation-id">doi:10.3758/s13414-022-02631-y</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            We developed a paradigm that leads to distinct patterns of responses produced by imprecise memories, and produced by guesses. We find clear evidence for guessing, in line with the notion of an item limit in visual working memory, but also suggest a resource-based model that can explain the observed results.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -1931,8 +1975,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1946,8 +1990,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -1961,77 +2005,80 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20guesses%22" class="tag" data-tooltip='Show items with the tag "guesses"'>
+      <a href='/research/?search="tag:%20guesses"' class="tag" data-tooltip='Show items with the tag "guesses"'>
         guesses
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20whole-report%22" class="tag" data-tooltip='Show items with the tag "whole-report"'>
+      <a href='/research/?search="tag:%20whole-report"' class="tag" data-tooltip='Show items with the tag "whole-report"'>
         whole-report
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20capacity%20limits%22" class="tag" data-tooltip='Show items with the tag "capacity limits"'>
-        capacity limits
+      <a href='/research/?search="tag:%20capacity-limits"' class="tag" data-tooltip='Show items with the tag "capacity-limits"'>
+        capacity-limits
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2021">2021</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gr9cj5" class="citation-image" aria-label="Estimating the statistical power to detect set‐size effects in contralateral delay activity">
-      <img src="https://www.ncbi.nlm.nih.gov/pmc/articles/instance/8084110/bin/nihms-1691056-f0006.jpg" alt="Estimating the statistical power to detect set‐size effects in contralateral delay activity" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gr9cj5" class="citation-title">
-      Estimating the statistical power to detect set‐size effects in contralateral delay activity
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, Kirsten C. S. Adam, Colin Quirk, Edward K. Vogel, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Psychophysiology
-        ·  
-      10 Feb 2021
-        ·  
-      doi:10.1111/psyp.13791
-    </div>
-
+      <a href="https://doi.org/gr9cj5" class="citation-image" aria-label="Estimating the statistical power to detect set size effects in contralateral delay activity">
+        <img src="https://www.ncbi.nlm.nih.gov/pmc/articles/instance/8084110/bin/nihms-1691056-f0006.jpg" alt="Estimating the statistical power to detect set size effects in contralateral delay activity" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          A downsampling analysis of two large datasets measuring the contralateral delay activity (CDA), estimating the statistical power for detecting the presence of the CDA and its set-size effects. We provide an app that can estimate the statistical power for a given number of trials and subjects.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gr9cj5" class="citation-title">
+        Estimating the statistical power to detect set‐size effects in contralateral delay activity
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, Kirsten C. S. Adam, Colin Quirk, Edward K. Vogel, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Psychophysiology</span>
+         · 
+        <span class="citation-date">10 Feb 2021</span>
+         · 
+        <span class="citation-id">doi:10.1111/psyp.13791</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            A downsampling analysis of two large datasets measuring the contralateral delay activity (CDA), estimating the statistical power for detecting the presence of the CDA and its set-size effects. We provide an app that can estimate the statistical power for a given number of trials and subjects.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -2045,8 +2092,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2060,8 +2107,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2075,73 +2122,76 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20contralateral%20delay%20activity%22" class="tag" data-tooltip='Show items with the tag "contralateral delay activity"'>
-        contralateral delay activity
+      <a href='/research/?search="tag:%20contralateral-delay-activity"' class="tag" data-tooltip='Show items with the tag "contralateral-delay-activity"'>
+        contralateral-delay-activity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20statistical%20power%22" class="tag" data-tooltip='Show items with the tag "statistical power"'>
-        statistical power
+      <a href='/research/?search="tag:%20statistical-power"' class="tag" data-tooltip='Show items with the tag "statistical-power"'>
+        statistical-power
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
 <h3 id="2019">2019</h3>
 
-<div class="citation">
-  
-    <a href="https://doi.org/gk4nrd" class="citation-image" aria-label="Visual working memory for letters varies with familiarity but not complexity.">
-      <img src="/images/familiar_letters.png" alt="Visual working memory for letters varies with familiarity but not complexity." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/gk4nrd" class="citation-title">
-      Visual working memory for letters varies with familiarity but not complexity.
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, Kimberley L. C. Khaw, Alex O. Holcombe, Patrick T. Goodbourn
-    </div>
-
-    <div class="citation-details">
-      Journal of Experimental Psychology: Learning, Memory, and Cognition
-        ·  
-      01 Oct 2019
-        ·  
-      doi:10.1037/XLM0000682
-    </div>
-
+      <a href="https://doi.org/gk4nrd" class="citation-image" aria-label="Visual working memory for letters varies with familiarity but not complexity.">
+        <img src="/images/familiar_letters.png" alt="Visual working memory for letters varies with familiarity but not complexity." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          Visual working memory is better for familiar letters compared to unfamiliar characters, including artifical characters matched in stimulus complexity. This suggests learned experience can benefit the encoding of visual information.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/gk4nrd" class="citation-title">
+        Visual working memory for letters varies with familiarity but not complexity.
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, Kimberley L. C. Khaw, Alex O. Holcombe, Patrick T. Goodbourn
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Experimental Psychology: Learning, Memory, and Cognition</span>
+         · 
+        <span class="citation-date">01 Oct 2019</span>
+         · 
+        <span class="citation-id">doi:10.1037/XLM0000682</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            Visual working memory is better for familiar letters compared to unfamiliar characters, including artifical characters matched in stimulus complexity. This suggests learned experience can benefit the encoding of visual information.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -2155,8 +2205,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2170,8 +2220,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2185,71 +2235,74 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20familiarity%22" class="tag" data-tooltip='Show items with the tag "familiarity"'>
+      <a href='/research/?search="tag:%20familiarity"' class="tag" data-tooltip='Show items with the tag "familiarity"'>
         familiarity
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20long-term%20memory%22" class="tag" data-tooltip='Show items with the tag "long-term memory"'>
-        long-term memory
+      <a href='/research/?search="tag:%20long-term-memory"' class="tag" data-tooltip='Show items with the tag "long-term-memory"'>
+        long-term-memory
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
 
-<div class="citation">
-  
-    <a href="https://doi.org/ggvpq6" class="citation-image" aria-label="“Memory compression” effects in visual working memory are contingent on explicit long-term memory.">
-      <img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7375746/bin/nihms-1605259-f0006.jpg" alt="“Memory compression” effects in visual working memory are contingent on explicit long-term memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-    </a>
-  
-
-  <div class="citation-text">
+<div class="citation-container">
+  <div class="citation">
     
-    <i class="icon fa-solid fa-scroll"></i>
-
-    <a href="https://doi.org/ggvpq6" class="citation-title">
-      “Memory compression” effects in visual working memory are contingent on explicit long-term memory.
-    </a>
-
-    <div class="citation-authors" tabindex="0">
-      William X. Q. Ngiam, James A. Brissenden, Edward Awh
-    </div>
-
-    <div class="citation-details">
-      Journal of Experimental Psychology: General
-        ·  
-      01 Aug 2019
-        ·  
-      doi:10.1037/xge0000649
-    </div>
-
+      <a href="https://doi.org/ggvpq6" class="citation-image" aria-label="Memory compression effects in visual working memory are contingent on explicit long-term memory.">
+        <img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7375746/bin/nihms-1605259-f0006.jpg" alt="Memory compression effects in visual working memory are contingent on explicit long-term memory." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-      
-        <div class="citation-description">
-          When to-be-remembered displays contain statistical regularities, we can recall more items overall. However, this is contingent on subjects having explicit awareness of the regularities, supporting a long-term memory ‘chunking’ account.
 
-        </div>
+    <div class="citation-text">
       
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/ggvpq6" class="citation-title">
+        “Memory compression” effects in visual working memory are contingent on explicit long-term memory.
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        William X. Q. Ngiam, James A. Brissenden, Edward Awh
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Journal of Experimental Psychology: General</span>
+         · 
+        <span class="citation-date">01 Aug 2019</span>
+         · 
+        <span class="citation-id">doi:10.1037/xge0000649</span>
+      </div>
 
       
-        <div class="citation-buttons">
-          
+        
+          <div class="citation-description">
+            When to-be-remembered displays contain statistical regularities, we can recall more items overall. However, this is contingent on subjects having explicit awareness of the regularities, supporting a long-term memory ‘chunking’ account.
+
+          </div>
+        
+
+        
+          <div class="citation-buttons">
             
+              
 
 
 
@@ -2263,8 +2316,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2278,8 +2331,8 @@
   </div>
 
 
-          
             
+              
 
 
 
@@ -2293,33 +2346,34 @@
   </div>
 
 
-          
-        </div>
-      
-
-      
+            
+          </div>
         
 
+        
+          
 
-  <div class="tags" data-link="https://palm-lab.github.io/research/">
+
+  <div class="tags">
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20chunking%22" class="tag" data-tooltip='Show items with the tag "chunking"'>
+      <a href='/research/?search="tag:%20chunking"' class="tag" data-tooltip='Show items with the tag "chunking"'>
         chunking
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20long-term%20memory%22" class="tag" data-tooltip='Show items with the tag "long-term memory"'>
-        long-term memory
+      <a href='/research/?search="tag:%20long-term-memory"' class="tag" data-tooltip='Show items with the tag "long-term-memory"'>
+        long-term-memory
       </a>
     
-      <a href="https://palm-lab.github.io/research/?search=%22tag:%20associative%20learning%22" class="tag" data-tooltip='Show items with the tag "associative learning"'>
-        associative learning
+      <a href='/research/?search="tag:%20associative-learning"' class="tag" data-tooltip='Show items with the tag "associative-learning"'>
+        associative-learning
       </a>
     
   </div>
 
 
+        
       
-    
+    </div>
   </div>
 </div>
   </section>
