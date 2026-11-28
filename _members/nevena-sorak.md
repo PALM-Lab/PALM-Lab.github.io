@@ -5,7 +5,7 @@ role: phd
 aliases:
   - Nevena Sorak
 links:
-  email: nevena.sorak@student.adelaide.edu.au
+  email: nevena.sorak@adelaide.edu.au
 ---
 
 # Bio
