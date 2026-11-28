@@ -23,5 +23,7 @@ jobs:
     secrets: inherit
 
   build-site:
+    # still run even if update-citations is skipped
+    if: ${{ !cancelled() && !failure() }}
     needs: update-citations
     uses: ./.github/workflows/build-site.yaml
