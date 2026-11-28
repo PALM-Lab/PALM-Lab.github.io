@@ -1,7 +1,7 @@
 ---
 name: Nevena Sorak
 image: images/members/nevena.jpeg
-role: honours
+role: phd
 aliases:
   - Nevena Sorak
 links:
