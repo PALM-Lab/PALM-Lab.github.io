@@ -1,6 +1,6 @@
 ---
 name: Carly Stagg
-image: images/members/carly.jpg
+image: https://researchers.adelaide.edu.au/sites/default/files/styles/profile_large/public/profile-images/7041.jpeg?itok=AWuIuPqc
 role: collaborator
 aliases:
   - Carly Stagg
